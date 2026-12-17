@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-label="STM32F407 to W5500 over SPI, W5500 to RFID reader over TCP/LLRP">
+  <rect width="400" height="220" rx="12" fill="#E6F1FB"/>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" text-anchor="middle">
+    <g fill="#FFFFFF" stroke="#185FA5" stroke-width="2">
+      <rect x="18" y="80" width="96" height="60" rx="6"/>
+      <rect x="152" y="80" width="96" height="60" rx="6"/>
+      <rect x="286" y="80" width="96" height="60" rx="6"/>
+    </g>
+    <g fill="#0C447C" font-size="16" font-weight="600">
+      <text x="66" y="108">STM32</text><text x="200" y="108">W5500</text><text x="334" y="108">UHF</text>
+    </g>
+    <g fill="#185FA5" font-size="12">
+      <text x="66" y="126">F407</text><text x="200" y="126">Ethernet</text><text x="334" y="126">RFID reader</text>
+    </g>
+    <g stroke="#378ADD" stroke-width="2.5" stroke-dasharray="6 4">
+      <path d="M114 110h38"/><path d="M248 110h38"/>
+    </g>
+    <g fill="#185FA5" font-size="12"><text x="133" y="70">SPI</text><text x="267" y="70">TCP</text></g>
+    <text x="200" y="182" fill="#0C447C" font-size="13">LLRP client · auto-reconnect · report parser</text>
+    <text x="200" y="40" fill="#185FA5" font-size="12">register level · no HAL / RTOS / LwIP</text>
+  </g>
+</svg>

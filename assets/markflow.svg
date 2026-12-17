@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-label="Markflow split-view Markdown editor illustration">
+  <rect width="400" height="220" rx="12" fill="#EEEDFE"/>
+  <rect x="28" y="24" width="344" height="172" rx="8" fill="#FFFFFF" stroke="#534AB7" stroke-width="2"/>
+  <path d="M28 52h344" stroke="#AFA9EC" stroke-width="2"/>
+  <g fill="#7F77DD"><circle cx="46" cy="38" r="5"/><circle cx="62" cy="38" r="5"/><circle cx="78" cy="38" r="5"/></g>
+  <text x="200" y="43" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#3C3489">Markflow</text>
+  <path d="M200 52v144" stroke="#AFA9EC" stroke-width="2"/>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#534AB7">
+    <text x="44" y="78"># Notes</text>
+    <text x="44" y="100">**bold** text</text>
+    <text x="44" y="122">- item one</text>
+    <text x="44" y="144">- item two</text>
+    <text x="44" y="166">`code`</text>
+  </g>
+  <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" fill="#26215C">
+    <text x="216" y="80" font-size="18" font-weight="600">Notes</text>
+    <text x="216" y="102" font-size="12"><tspan font-weight="700">bold</tspan> text</text>
+    <text x="216" y="124" font-size="12">• item one</text>
+    <text x="216" y="146" font-size="12">• item two</text>
+  </g>
+  <rect x="216" y="156" width="40" height="16" rx="3" fill="#EEEDFE"/>
+  <text x="236" y="168" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#3C3489">code</text>
+</svg>
